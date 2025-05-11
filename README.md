@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Mohit72188
+- 👋 Hi, I’m Mohit Umesh Vyas
 - 👀 I’m interested in Data Science
 - 🌱 I’m currently learning prompt engineering.
 - 💞️ I’m looking to collaborate on 
